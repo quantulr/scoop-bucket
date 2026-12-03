@@ -1,0 +1,46 @@
+{
+    "version": "0.1.16",
+    "description": "A coding agent in one native binary. Works with any model, reviews risky actions before they run, and can rewind any change, files included.",
+    "homepage": "https://github.com/egoist/oi",
+    "license": "MIT",
+    "notes": "oi updates itself by default. With Scoop managing versions, consider setting \"auto_update\": false in ~/.config/oi/config.json.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/egoist/oi/releases/download/v0.1.16/oi-windows-x64.exe",
+            "hash": "d5931abd37b7551b066f6ed4c1d5aff2b8f03026f300517e55bd9f51cbff6f77",
+            "bin": [
+                [
+                    "oi-windows-x64.exe",
+                    "oi"
+                ]
+            ]
+        },
+        "arm64": {
+            "url": "https://github.com/egoist/oi/releases/download/v0.1.16/oi-windows-arm64.exe",
+            "hash": "0509e666ae1e6ffce81666d9accc38a1cbe5b57fa373d917f868165aede03c29",
+            "bin": [
+                [
+                    "oi-windows-arm64.exe",
+                    "oi"
+                ]
+            ]
+        }
+    },
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/egoist/oi/releases/download/v$version/oi-windows-x64.exe",
+                "hash": {
+                    "url": "https://github.com/egoist/oi/releases/download/v$version/checksums.txt"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/egoist/oi/releases/download/v$version/oi-windows-arm64.exe",
+                "hash": {
+                    "url": "https://github.com/egoist/oi/releases/download/v$version/checksums.txt"
+                }
+            }
+        }
+    }
+}
