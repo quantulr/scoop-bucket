@@ -1,12 +1,12 @@
 {
-    "version": "4.19.1",
+    "version": "4.20.0",
     "description": "🌩 Self-hosted file management and sharing system, supports multiple storage providers",
     "homepage": "https://github.com/cloudreve/cloudreve",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudreve/cloudreve/releases/download/4.19.1/cloudreve_4.19.1_windows_amd64.zip",
-            "hash": "bdfdfcff0dca6dcfd800ddc817b505c64abf7d069de67e366cb6d4d0b3f8d6ab"
+            "url": "https://github.com/cloudreve/cloudreve/releases/download/4.20.0/cloudreve_4.20.0_windows_amd64.zip",
+            "hash": "18626c57d72e3f073db84d1a4db3f2dc3087a170ca5639cb163dd989be9b0fe8"
         }
     },
     "bin": "cloudreve.exe",
