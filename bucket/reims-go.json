@@ -1,0 +1,48 @@
+{
+    "version": "0.3.1",
+    "description": "A macOS virtual machine for Windows. GPU-accelerated, ready out of the box.",
+    "homepage": "https://github.com/Nwflower/Reims-Go",
+    "license": "Apache-2.0",
+    "notes": "On first launch, pick a data folder and install the runtime when prompted. The executable is not code-signed, so Windows SmartScreen may warn the first time you run it.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.3.1/reims-go-v0.3.1-windows-amd64.zip",
+            "hash": "eff0f6e059240b8e3bf612b64ade88f52fa2545d950bde4daa593fc45d96c9fe",
+            "bin": [
+                [
+                    "reims-go-v0.3.1-windows-amd64.exe",
+                    "reims-go"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "reims-go-v0.3.1-windows-amd64.exe",
+                    "Reims-Go"
+                ]
+            ]
+        }
+    },
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Nwflower/Reims-Go/releases/download/v$version/reims-go-v$version-windows-amd64.zip",
+                "hash": {
+                    "url": "https://github.com/Nwflower/Reims-Go/releases/download/v$version/SHA256SUMS.txt"
+                },
+                "bin": [
+                    [
+                        "reims-go-v$version-windows-amd64.exe",
+                        "reims-go"
+                    ]
+                ],
+                "shortcuts": [
+                    [
+                        "reims-go-v$version-windows-amd64.exe",
+                        "Reims-Go"
+                    ]
+                ]
+            }
+        }
+    }
+}
